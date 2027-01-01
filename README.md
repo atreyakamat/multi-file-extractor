@@ -36,7 +36,7 @@ A lightweight desktop application for batch extracting multiple archive files wi
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/atreyakamat/multi-file-extractor.git
 cd multi-file-extractor
 
 # Install dependencies
